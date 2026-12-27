@@ -1,0 +1,21 @@
+- AgriVision
+  - static
+    - css
+    - js
+    - images
+    - uploads
+      - user_image.jpg
+    - output
+      - annotated_image.jpg
+  - templates
+    - index.html
+    - detection.html
+    - about.html
+    - contact.html
+    - gallery.html
+    - service.html
+  - app.py
+  - detect.py
+  - crop_weed_detection.weights
+  - crop_weed.cfg
+  - obj.names
